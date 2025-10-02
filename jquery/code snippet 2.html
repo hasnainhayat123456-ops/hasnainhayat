@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<script>
+        $(document).ready(function() {
+      
+            $("p").css("color", "green");
+
+            $(".highlight").css("font-weight", "bold");
+
+            
+            $("#unique").css("background-color", "lightblue");
+
+           
+            $("input[name='email']").val("example@example.com");
+        });
+    </script>
+<body>
+    <h1>simple jquery selectors Example</h1>
+    <p>this is the first paragraph.</p>
+    <p class="highlight">this paragraph has the class "highlight". </p>
+    <p>this is anather paragraph.</p>
+    <div id="unique">this div has the ID "unique.</div>
+    <input type="text"name="email"placeholde="enter your email">
+</body>
+</html>

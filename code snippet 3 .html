@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<script>
+        $(document).ready(function() {
+            
+            $("#hidebutton").click(function() {
+                $("p").hide();
+            });
+
+            
+            $("#showbutton").click(function() {
+                $("p").show();
+            });
+
+            
+            
+            $("#togglediv").click(function() {
+                
+                    $(this).toggleClass("highlight");
+                
+            });
+        });
+    </script>
+<body>
+    <h1>jquery functionality example</h1>
+    <p>this is the first paragraph.</p>
+    <p>this is another paragraph.</p>
+    <button id="hidebutton">hide paragraph</button>
+    <button id="showbutton">show paragraph</button>
+    <div id="togglediv"style="margin: top 20px; padding: 10px;
+    border: 1px solid black;">
+    click me to toggle background background color
+    </div>
+
+</body>
+</html>
